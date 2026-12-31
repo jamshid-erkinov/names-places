@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names and places</title>
+<meta name="theme-color" content="#b98a5e">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <article class="page">
+    <header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+    <div id="try"></div>
+    <p id="text" aria-live="polite"></p>
+    <form id="form" hidden><textarea name="text" rows="5" maxlength="1000" data-aria="write"></textarea><button data-t="check"></button></form>
+    <p id="truth"></p>
+    <ul id="kinds"></ul>
+  </article>
+  <button id="own" data-t="own"></button>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+ "facts": {
+  "train": 60000,
+  "test": 5000,
+  "ms": 23.428245115280152,
+  "mb": 135.132078,
+  "f1": 89.87714358843101,
+  "precision": 90.54925219185147,
+  "recall": 89.21493902439023,
+  "full_f1": 93.11500284504015,
+  "base_f1": 46.02290506289505,
+  "by_language": {
+   "en": 88.25015792798484,
+   "de": 91.93205944798301,
+   "es": 93.0334270540456,
+   "fr": 90.41255084253342,
+   "ru": 84.05990016638935
+  }
+ },
+ "labels": [
+  "O",
+  "B-PER",
+  "I-PER",
+  "B-ORG",
+  "I-ORG",
+  "B-LOC",
+  "I-LOC",
+  "B-MISC",
+  "I-MISC"
+ ],
+ "max_len": 128,
+ "base_model": "distilbert-base-multilingual-cased",
+ "data": "WikiNEuRal (Babelscape), CC BY-NC-SA 4.0"
+}
