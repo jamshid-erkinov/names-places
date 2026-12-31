@@ -2,6 +2,8 @@
 
 Paste a text in English, German, Spanish, French or Russian. The app marks people, places, organisations and other names, like a marker on paper.
 
+<img src="docs/screenshot.jpg" width="360" alt="The app on a phone">
+
 | F1 on 5,000 test sentences | |
 |---|---|
 | The usual tag of each word | 46.0% |
